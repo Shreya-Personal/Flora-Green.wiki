@@ -67,7 +67,9 @@ Below are two DIKW Pyramid Abstractions. The first shows the process of informat
 | - MQTT Subscribe                   |  E         | JW       |
 | - Petal Servo Control              |  E       | JW       |
 | - Petal LED Control                |  E       | JW       |
- 
+
+### Team Member A: Shreya Singh (SS) 
+I am to handle all the communication between the base node and the sensor nodes due to my experience with these controllers. Tasks such as sensor readings, Bluetooth transmission, serializing data, and managing MQTT communication align well with my practical experience of wireless protocols learnt within the course as the lab's partner A. I, therefore, am completing these tasks and detailing all relevant wireless protocol for packeted data. 
 ## Equipment Needed
 ## Progress 
 
