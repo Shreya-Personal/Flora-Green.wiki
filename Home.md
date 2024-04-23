@@ -17,6 +17,9 @@ As the Thingy52 has Bluetooth connectivity, the Thingy52 will communicate sensor
 ## Wireless Network Communication
 ## Algorithm Schemes 
 ## DIKW Pyramid Abstraction 
+Below are two DIKW Pyramid Abstractions. The first shows the process of information for the general device. The second poses the situation of evaluating whether an area is suitable for study. 
+
+
 ## Team Members and Roles 
 ## Equipment Needed
 ## Progress 
