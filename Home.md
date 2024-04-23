@@ -15,6 +15,15 @@ As the Thingy52 has Bluetooth connectivity, the Thingy52 will communicate sensor
 ## System Overview
 ## Sensor Integration 
 ## Wireless Network Communication
+### Network Topology:
+Sensors (using Bluetooth beacon) -> Base Node \
+Base Node (using MQTT) -> Mechanical Plant Device
+### IoT Protocols:
+**Bluetooth Beacon:** Used for short-range communication between sensors and the base node. It includes a preamble (0xFF), UUID (0x7353), and data packets containing sound amplitude, temperature, and CO2 levels, followed by an end-of-transmission signal (0x56). \
+**MQTT (Message Queuing Telemetry Transport):** Used for communication between the base node and the mechanical plant device. It uses a JSON format message with fields for time, petal status (open or closed), and brightness level (1 to 10). 
+### Data Rate 
+Bluetooth Data Packet contains 72bits per transmission. Sensor values will be taken per second so this is assumed as 72bits per second. \
+The MQTT JSON string includes 33 Characters which is 33 bytes of information in UTF-8 and ASCII encoding. Therefore the data rate is 66 bytes per second 
 ## Algorithm Schemes 
 ## DIKW Pyramid Abstraction 
 Below are two DIKW Pyramid Abstractions. The first shows the process of information for the general device. The second poses the situation of evaluating whether an area is suitable for study. 
