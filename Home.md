@@ -1,7 +1,7 @@
 
 # Indoor Sound Pollution Mechanical Plant Avatar 
 ## Project and Scenario Description
-The aim of this project is to judge the quality of the environment using three sensor mediums. These mediums are temperature, ambient light and acoustic sound level. 
+The aim of this project is to judge the quality of the environment using three sensor mediums. These mediums are temperature, Co2 content and acoustic sound level. 
 
 The acoustic sound level and temperature dictates whether the flower is open (sound level is low and temperature suitable) or closed (sound level is high or temperature not suitable).
 Acoustic sound level will be sensed by the onboard digital PCM signal on the Thingy52. The GUI will display the current sound level and will be able to control the threshold that affects whether the flower is open or closed. 
