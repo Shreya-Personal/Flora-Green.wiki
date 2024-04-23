@@ -44,7 +44,30 @@ Below are two DIKW Pyramid Abstractions. The first shows the process of informat
 </table>
 
 
-## Team Members and Roles 
+## Team Members and Roles
+### Task Assignments 
+| Task                               | Difficulty | Assignee |
+|------------------------------------|------------|----------|
+| Thingy:52 (Sensors) - Zephyr                               |
+| - Co2 Sensor Reading               |  E         | SS       |
+| - Temperature Sensor Reading       |  E         | SS       |
+| - PCM Sensor Reading               |  H         | SS       |
+| - Bluetooth Transmission           |  M         | SS       |
+| nRf52840 (Base Node) - Zephyr                              |
+| - Bluetooth Receive + Filtering    |  E         | SS       |
+| - Serialisation of Data            |  M         | SS       |
+| - UART send to PC                  |  E         | SS       |
+| PC (Base Node) – Python                                    |
+| - Read Sensors (UART)              |  E         | SS       |
+| - GUI Sensor Value Display         |  M         | JW       |
+| - GUI Sensor Control Slider        |  M         | JW       |
+| - Data Fusion (TBD)                |  H         | SS       |
+| - Publish MQTT                     |  E         | SS       |
+| Flower – Arduino IDE                                       |
+| - MQTT Subscribe                   |  E         | JW       |
+| - Petal Servo Control              |  E       | JW       |
+| - Petal LED Control                |  E       | JW       |
+ 
 ## Equipment Needed
 ## Progress 
 
