@@ -17,3 +17,7 @@ As the Thingy52 has Bluetooth connectivity, the Thingy52 will communicate sensor
 ## Wireless Network Communication
 ## Algorithm Schemes 
 ## DIKW Pyramid Abstraction 
+## Team Members and Roles 
+## Equipment Needed
+## Progress 
+
