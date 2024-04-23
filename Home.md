@@ -1,3 +1,4 @@
+<div style="text-align: justify;">
 
 # Indoor Sound Pollution Mechanical Plant Avatar 
 ## Project and Scenario Description
@@ -32,7 +33,7 @@ Base Node (using MQTT) -> Mechanical Plant Device
 
 ### Data Rate 
 Bluetooth Data Packet contains 72bits per transmission. Sensor values will be taken per second so this is assumed as 72bits per second. \
-The MQTT JSON string includes 33 Characters which is 33 bytes of information in UTF-8 and ASCII encoding. Therefore the data rate is 66 bytes per second 
+The MQTT JSON string includes 33 Characters which is 33 bytes of information in UTF-8 and ASCII encoding. Therefore the data rate is 66 bytes per second. 
 ## Algorithm Schemes 
 ## DIKW Pyramid Abstraction 
 Below are two DIKW Pyramid Abstractions. The first shows the process of information for the general device. The second poses the situation of evaluating whether an area is suitable for study. 
@@ -70,6 +71,9 @@ Below are two DIKW Pyramid Abstractions. The first shows the process of informat
 
 ### Team Member A: Shreya Singh (SS) 
 I am to handle all the communication between the base node and the sensor nodes due to my experience with these controllers. Tasks such as sensor readings, Bluetooth transmission, serializing data, and managing MQTT communication align well with my practical experience of wireless protocols learnt within the course as the lab's partner A. I, therefore, am completing these tasks and detailing all relevant wireless protocol for packeted data. 
+
+### Team Member B: James Walker (JW)
 ## Equipment Needed
 ## Progress 
 
+</div>
