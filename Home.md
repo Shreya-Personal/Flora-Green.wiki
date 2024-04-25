@@ -58,6 +58,9 @@ Below are two DIKW Pyramid Abstractions. The first shows the process of informat
 | - Bluetooth Receive + Filtering    |  E         | SS       |
 | - Serialisation of Data            |  M         | SS       |
 | - UART send to PC                  |  E         | SS       |
+| M5Core2                                                    |
+| - Subscribe MQTT                   | E          | SS       |
+| - Send digital + analog signal     | E          | SS       |
 | PC (Base Node) – Python                                    |
 | - Read Sensors (UART)              |  E         | SS       |
 | - GUI Sensor Value Display         |  M         | JW       |
