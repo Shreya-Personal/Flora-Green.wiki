@@ -22,6 +22,10 @@ In order to measure the project's success and its ability to meet to the brief, 
 * Sensitivity:
 
 ## System Overview
+A block diagram was created to outline the workflow and visualise interactions between various subsystems:
+
+![image](https://github.com/Shreya-Personal/Flora-Green/assets/110072385/e7abd24f-c897-450a-b97f-d520cca16724)
+
 ## Sensor Integration 
 ## Wireless Network Communication
 ### Network Topology:
