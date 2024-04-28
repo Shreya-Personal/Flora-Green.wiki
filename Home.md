@@ -13,6 +13,15 @@ The vibrancy of light from the petal LEDs will signal The CO2 content within the
 As the Thingy52 has Bluetooth connectivity, the Thingy52 will communicate sensor data with the nRF52 board via iBeacon protocol. The nrf52 board will serialise this data and send it through UART to the PC, where most of the data processing will occur. The PC will process this data and the thresholds and publish a message to MQTT, most likely comprising of LED strength and Open or Close status.  As the flower does not has WiFi connectivity, the m5Core2 will receive these MQTT packets and respond with 1 digital signal for open(0) or close(1) and 1 analog signal corresponding to an LED level, 1-10.
 
 ## KPIs
+
+In order to measure the project's success and its ability to meet to the brief, five KPIs were selected, as following:
+* Measurements:
+* Display:
+* Control:
+* Connection
+
+# sensitivity
+
 ## System Overview
 ## Sensor Integration 
 ## Wireless Network Communication
