@@ -15,7 +15,7 @@ As the Thingy52 has Bluetooth connectivity, the Thingy52 will communicate sensor
 ## KPIs
 
 In order to measure the project's success and its ability to meet to the brief, five KPIs were selected as specific goals. Since there are no clearly measurable quantities, the KPIs cover the broad categories that are required for a viable solution, as following:
-* Sensor Measurements: Can the Thingy52 record CO2 levels, sound and temperature? Are these quantities accurate? Reliable? Stable?
+* Sensor Measurements: Can the Thingy52 record CO2 levels? Temperature? Sound levels via the onboard PCM signal? Are these quantities accurate? Reliable? Stable?
 * Measurement Display: Does the PC GUI receive measurements from the Thingy52 (Bluetooth) via the NRF board (UART)? Are these clearly shown on screen with corresponding units? Are they accurate? Do they update in a reasonable timeframe?
 * Flower Control: Can the flower petals be adjusted (open/shut)? Is the LED brightness controllable? Can these outputs be driven by the M5Core 2 GPIO pins? Are the levels fine-grained (half open, half dim)?
 * Communication: Does the Thingy52-NRF board Bluetooth connection work? Can the PC GUI receive data from the NRF board over UART? Is the mechanical flower controlled by the PC GUI through Wifi? Are these connections all reliable? Are the communication protocols clearly defined?
