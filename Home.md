@@ -93,6 +93,8 @@ Below are two DIKW Pyramid Abstractions. The first shows the process of informat
 I am to handle all the communication between the base node and the sensor nodes due to my experience with these controllers. Tasks such as sensor readings, Bluetooth transmission, serializing data, and managing MQTT communication align well with my practical experience of wireless protocols learnt within the course as the lab's partner A. I, therefore, am completing these tasks and detailing all relevant wireless protocol for packeted data. 
 
 ### Team Member B: James Walker (JW)
+Since I made the GUI for Prac 3, I am going to continue with the PC GUI for this task, requiring some expansion on the previous task. Furthermore, I take responsibility for the flower outputs, using the Wifi connection to directly control the servo motor for the petals (PWM) and the LED brightness (analog) with GPIO pins.
+
 ## Equipment Needed
 ## Progress 
 
