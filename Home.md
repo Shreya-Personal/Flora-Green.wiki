@@ -14,12 +14,12 @@ As the Thingy52 has Bluetooth connectivity, the Thingy52 will communicate sensor
 
 ## KPIs
 
-In order to measure the project's success and its ability to meet to the brief, five KPIs were selected as specific goals, as following:
-* Measurements:
-* Display:
-* Control:
-* Communication:
-* Sensitivity:
+In order to measure the project's success and its ability to meet to the brief, five KPIs were selected as specific goals. Since there are no clearly measurable quantities, the KPIs cover the broad categories that are required for a viable solution, as following:
+* Sensor Measurements: Can the Thingy52 record CO2 levels, sound and temperature? Are these quantities accurate? Reliable? Stable?
+* Measurement Display: Does the PC GUI receive measurements from the Thingy52 (Bluetooth) via the NRF board (UART)? Are these clearly shown on screen with corresponding units? Are they accurate? Do they update in a reasonable timeframe?
+* Flower Control: Can the flower petals be adjusted (open/shut)? Is the LED brightness controllable? Can these outputs be driven by the M5Core 2 GPIO pins? Are the levels fine-grained (half open, half dim)?
+* Communication: Does the Thingy52-NRF board Bluetooth connection work? Can the PC GUI receive data from the NRF board over UART? Is the mechanical flower controlled by the PC GUI through Wifi? Are these connections all reliable? Are the communication protocols clearly defined?
+* Flower Sensitivity: Do the sensor values directly influence the mechanical flower outputs? Can this be demonstrated? Is the response observable? Are the thresholds customisable via the PC GUI? Does the response occur within a reasonable timeframe?
 
 ## System Overview
 A block diagram was created to outline the workflow and visualise interactions between various subsystems:
@@ -27,7 +27,7 @@ A block diagram was created to outline the workflow and visualise interactions b
 ![image](https://github.com/Shreya-Personal/Flora-Green/assets/110072385/e7abd24f-c897-450a-b97f-d520cca16724)
 
 ## Sensor Integration 
-Expanding on the details provided in the block diagram above, various senors need to be integrated cohesively to create the overall solution.
+Expanding on the details provided in the block diagram above, various sensors need to be integrated cohesively to create the overall solution.
 * Temperature: communicated via Bluetooth, sent to PC via UART, displayed on GUI, control mechanical flower petals via Wifi in combination with sound level.
 * Sound levels (PCM): communicated via Bluetooth, sent to PC via UART, displayed on GUI, control mechanical flower petals via Wifi in combination with temperature.
 * CO2 concentration: communicated via Bluetooth, sent to PC via UART, displayed on GUI, control mechanical flower LED brightness via Wifi.
