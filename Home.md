@@ -14,13 +14,12 @@ As the Thingy52 has Bluetooth connectivity, the Thingy52 will communicate sensor
 
 ## KPIs
 
-In order to measure the project's success and its ability to meet to the brief, five KPIs were selected, as following:
+In order to measure the project's success and its ability to meet to the brief, five KPIs were selected as specific goals, as following:
 * Measurements:
 * Display:
 * Control:
-* Connection
-
-### sensitivity
+* Communication:
+* Sensitivity:
 
 ## System Overview
 ## Sensor Integration 
