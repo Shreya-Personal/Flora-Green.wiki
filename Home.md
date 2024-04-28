@@ -27,6 +27,11 @@ A block diagram was created to outline the workflow and visualise interactions b
 ![image](https://github.com/Shreya-Personal/Flora-Green/assets/110072385/e7abd24f-c897-450a-b97f-d520cca16724)
 
 ## Sensor Integration 
+Expanding on the details provided in the block diagram above, various senors need to be integrated cohesively to create the overall solution.
+* Temperature: communicated via Bluetooth, sent to PC via UART, displayed on GUI, control mechanical flower petals via Wifi in combination with sound level.
+* Sound levels (PCM): communicated via Bluetooth, sent to PC via UART, displayed on GUI, control mechanical flower petals via Wifi in combination with temperature.
+* CO2 concentration: communicated via Bluetooth, sent to PC via UART, displayed on GUI, control mechanical flower LED brightness via Wifi.
+
 ## Wireless Network Communication
 ### Network Topology:
 Sensors (using Bluetooth beacon) -> Base Node \
