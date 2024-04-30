@@ -64,30 +64,30 @@ Below are two DIKW Pyramid Abstractions. The first shows the process of informat
 
 ## Team Members and Roles
 ### Task Assignments 
-| Task                               | Difficulty | Assignee |
-|------------------------------------|------------|----------|
-| Thingy:52 (Sensors) - Zephyr                               |
-| - Co2 Sensor Reading               |  E         | SS       |
-| - Temperature Sensor Reading       |  E         | SS       |
-| - PCM Sensor Reading               |  H         | SS       |
-| - Bluetooth Transmission           |  M         | SS       |
-| nRf52840 (Base Node) - Zephyr                              |
-| - Bluetooth Receive + Filtering    |  E         | SS       |
-| - Serialisation of Data            |  M         | SS       |
-| - UART send to PC                  |  E         | SS       |
-| M5Core2                                                    |
-| - Subscribe MQTT                   | E          | SS       |
-| - Send digital + analog signal     | E          | SS       |
-| PC (Base Node) – Python                                    |
-| - Read Sensors (UART)              |  E         | SS       |
-| - GUI Sensor Value Display         |  M         | JW       |
-| - GUI Sensor Control Slider        |  M         | JW       |
-| - Data Fusion (TBD)                |  H         | SS       |
-| - Publish MQTT                     |  E         | SS       |
-| Flower – Arduino IDE                                       |
-| - MQTT Subscribe                   |  E         | JW       |
-| - Petal Servo Control              |  E       | JW       |
-| - Petal LED Control                |  E       | JW       |
+| Task                               | Difficulty | Assignee | Completion|
+|------------------------------------|------------|----------|----------|
+| Thingy:52 (Sensors) - Zephyr                               |          |
+| - Co2 Sensor Reading               |  E         | SS       |    Y      |
+| - Temperature Sensor Reading       |  E         | SS       |    Y     |
+| - PCM Sensor Reading               |  H         | SS       |          |
+| - Bluetooth Transmission           |  M         | SS       |    Y      |
+| nRf52840 (Base Node) - Zephyr                              |          |
+| - Bluetooth Receive + Filtering    |  E         | SS       |    Y      |
+| - Serialisation of Data            |  M         | SS       |    Y      |
+| - UART send to PC                  |  E         | SS       |    Y      |
+| M5Core2                                                    |          |
+| - Subscribe MQTT                   | E          | SS       |    Y      |
+| - Send digital + analog signal     | E          | SS       |    Y     |
+| PC (Base Node) – Python                                    |          |
+| - Read Sensors (UART)              |  E         | SS       |          |
+| - GUI Sensor Value Display         |  M         | JW       |          |
+| - GUI Sensor Control Slider        |  M         | JW       |          |
+| - Data Fusion (TBD)                |  H         | SS       |          |
+| - Publish MQTT                     |  E         | SS       |          |
+| Flower – Arduino IDE                                       |          |
+| - MQTT Subscribe                   |  E         | JW       |          |
+| - Petal Servo Control              |  E       | JW       |          |
+| - Petal LED Control                |  E       | JW       |          |
 
 ### Team Member A: Shreya Singh (SS) 
 I am to handle all the communication between the base node and the sensor nodes due to my experience with these controllers. Tasks such as sensor readings, Bluetooth transmission, serializing data, and managing MQTT communication align well with my practical experience of wireless protocols learnt within the course as the lab's partner A. I, therefore, am completing these tasks and detailing all relevant wireless protocol for packeted data. 
