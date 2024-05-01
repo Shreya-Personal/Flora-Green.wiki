@@ -79,11 +79,11 @@ Below are two DIKW Pyramid Abstractions. The first shows the process of informat
 | - Subscribe MQTT                   | E          | SS       |    Y      |
 | - Send digital + analog signal     | E          | SS       |    Y     |
 | PC (Base Node) – Python                                    |          |
-| - Read Sensors (UART)              |  E         | SS       |          |
+| - Read Sensors (UART)              |  E         | SS       |    Y      |
 | - GUI Sensor Value Display         |  M         | JW       |          |
 | - GUI Sensor Control Slider        |  M         | JW       |          |
-| - Data Fusion (TBD)                |  H         | SS       |          |
-| - Publish MQTT                     |  E         | SS       |          |
+| - Data Fusion (TBD)                |  H         | SS       |     Y     |
+| - Publish MQTT                     |  E         | SS       |     Y    |
 | Flower – Arduino IDE                                       |          |
 | - MQTT Subscribe                   |  E         | JW       |          |
 | - Petal Servo Control              |  E       | JW       |          |
