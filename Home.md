@@ -5,7 +5,7 @@
 The aim of this project is to judge the quality of the environment using three sensor mediums. These mediums are temperature, Co2 content and acoustic sound level. 
 
 The acoustic sound level and temperature dictates whether the flower is open (sound level is low and temperature suitable) or closed (sound level is high or temperature not suitable).
-Acoustic sound level will be sensed by the onboard digital PCM signal on the Thingy52. The GUI will display the current sound level and will be able to control the threshold that affects whether the flower is open or closed. 
+Acoustic sound level will be sensed by a Ky-038 Sound Sensor connected to an analog input on the Thingy52. The GUI will display the current sound level and will be able to control the threshold that affects whether the flower is open or closed. 
 Temperature will be sensed by the on the Thingy52 and displayed on the GUI. The threshold will also be controllable by the GUI. 
 
 The vibrancy of light from the petal LEDs will signal The CO2 content within the surrounding air. This will be displayed on the GUI. 
@@ -15,7 +15,7 @@ As the Thingy52 has Bluetooth connectivity, the Thingy52 will communicate sensor
 ## KPIs
 
 In order to measure the project's success and its ability to meet to the brief, five KPIs were selected as specific goals. Since there are no clearly measurable quantities, the KPIs cover the broad categories that are required for a viable solution, as following:
-* Sensor Measurements: Can the Thingy52 record CO2 levels? Temperature? Sound levels via the onboard PCM signal? Are these quantities accurate? Reliable? Stable?
+* Sensor Measurements: Can the Thingy52 record CO2 levels? Temperature? Sound levels via the sound sensor? Are these quantities accurate? Reliable? Stable?
 * Measurement Display: Does the PC GUI receive measurements from the Thingy52 (Bluetooth) via the NRF board (UART)? Are these clearly shown on screen with corresponding units? Are they accurate? Do they update in a reasonable timeframe?
 * Flower Control: Can the flower petals be adjusted (open/shut)? Is the LED brightness controllable? Can these outputs be driven by the M5Core 2 GPIO pins? Are the levels fine-grained (half open, half dim)?
 * Communication: Does the Thingy52-NRF board Bluetooth connection work? Can the PC GUI receive data from the NRF board over UART? Is the mechanical flower controlled by the PC GUI through Wifi? Are these connections all reliable? Are the communication protocols clearly defined?
@@ -69,7 +69,7 @@ Below are two DIKW Pyramid Abstractions. The first shows the process of informat
 | Thingy:52 (Sensors) - Zephyr                               |          |
 | - Co2 Sensor Reading               |  E         | SS       |    Y      |
 | - Temperature Sensor Reading       |  E         | SS       |    Y     |
-| - PCM Sensor Reading               |  H         | SS       |          |
+| - Sound Sensor Reading               |  H         | SS       |   Y       |
 | - Bluetooth Transmission           |  M         | SS       |    Y      |
 | nRf52840 (Base Node) - Zephyr                              |          |
 | - Bluetooth Receive + Filtering    |  E         | SS       |    Y      |
