@@ -29,7 +29,7 @@ A block diagram was created to outline the workflow and visualise interactions b
 ## Sensor Integration 
 Expanding on the details provided in the block diagram above, various sensors need to be integrated cohesively to create the overall solution.
 * Temperature: communicated via Bluetooth, sent to PC via UART, displayed on GUI, control mechanical flower petals via Wifi in combination with sound level, acceptable threshold is customisable via GUI.
-* Sound levels (PCM): communicated via Bluetooth, sent to PC via UART, displayed on GUI, control mechanical flower petals via Wifi in combination with temperature, acceptable threshold is customisable via GUI.
+* Sound levels: communicated via Bluetooth, sent to PC via UART, displayed on GUI, control mechanical flower petals via Wifi in combination with temperature, acceptable threshold is customisable via GUI.
 * CO2 concentration: communicated via Bluetooth, sent to PC via UART, displayed on GUI, control mechanical flower LED brightness via Wifi, acceptable threshold is customisable via GUI.
 
 ## Wireless Network Communication
