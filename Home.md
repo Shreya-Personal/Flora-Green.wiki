@@ -85,7 +85,6 @@ Below are two DIKW Pyramid Abstractions. The first shows the process of informat
 | - Data Fusion (TBD)                |  H         | SS       |     Y     |
 | - Publish MQTT                     |  E         | SS       |     Y    |
 | Flower – Arduino IDE                                       |          |
-| - MQTT Subscribe                   |  E         | JW       |          |
 | - Petal Servo Control              |  E       | JW       |          |
 | - Petal LED Control                |  E       | JW       |          |
 
