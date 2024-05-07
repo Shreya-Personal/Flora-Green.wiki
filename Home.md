@@ -77,7 +77,7 @@ Below are two DIKW Pyramid Abstractions. The first shows the process of informat
 | - UART send to PC                  |  E         | SS       |    Y      |
 | M5Core2                                                    |          |
 | - Subscribe MQTT                   | E          | SS       |    Y      |
-| - Send digital + analog signal     | E          | SS       |    Y     |
+| - Send digital + analog signal     | E          | SS       |          |
 | PC (Base Node) – Python                                    |          |
 | - Read Sensors (UART)              |  E         | SS       |    Y      |
 | - GUI Sensor Value Display         |  M         | JW       |          |
