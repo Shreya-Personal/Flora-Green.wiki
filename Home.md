@@ -75,15 +75,15 @@ Below are two DIKW Pyramid Abstractions. The first shows the process of informat
 | - Bluetooth Receive + Filtering    |  E         | SS       |    Y      |
 | - Serialisation of Data            |  M         | SS       |    Y      |
 | - UART send to PC                  |  E         | SS       |    Y      |
-| M5Core2                                                    |          |
-| - Subscribe MQTT                   | E          | SS       |    Y      |
-| - Send digital + analog signal     | E          | SS       |    Y      |
 | PC (Base Node) – Python                                    |          |
 | - Read Sensors (UART)              |  E         | SS       |    Y      |
 | - GUI Sensor Value Display         |  M         | JW       |          |
 | - GUI Sensor Control Slider        |  M         | JW       |          |
 | - Data Fusion (TBD)                |  H         | SS       |     Y     |
 | - Publish MQTT                     |  E         | SS       |     Y    |
+| M5Core2                                                    |          |
+| - Subscribe MQTT                   | E          | SS       |    Y      |
+| - Send digital + analog signal     | E          | SS       |    Y      |
 | Flower – Arduino IDE                                       |          |
 | - Petal Servo Control              |  E       | JW       |          |
 | - Petal LED Control                |  E       | JW       |          |
