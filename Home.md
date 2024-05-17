@@ -77,16 +77,16 @@ Below are two DIKW Pyramid Abstractions. The first shows the process of informat
 | - UART send to PC                  |  E         | SS       |    Y      |
 | PC (Base Node) – Python                                    |          |
 | - Read Sensors (UART)              |  E         | SS       |    Y      |
-| - GUI Sensor Value Display         |  M         | JW       |          |
-| - GUI Sensor Control Slider        |  M         | JW       |          |
+| - GUI Sensor Value Display         |  M         | JW       |     Y     |
+| - GUI Sensor Control Slider        |  M         | JW       |     Y     |
 | - Data Fusion (TBD)                |  H         | SS       |     Y     |
 | - Publish MQTT                     |  E         | SS       |     Y    |
 | M5Core2                                                    |          |
 | - Subscribe MQTT                   | E          | SS       |    Y      |
 | - Send digital + analog signal     | E          | SS       |    Y      |
 | Flower – Arduino IDE                                       |          |
-| - Petal Servo Control              |  E       | JW       |          |
-| - Petal LED Control                |  E       | JW       |          |
+| - Petal Servo Control              |  E       | JW       |      Y    |
+| - Petal LED Control                |  E       | JW       |      Y    |
 
 ### Team Member A: Shreya Singh (SS) 
 I am to handle all the communication between the base node and the sensor nodes due to my experience with these controllers. Tasks such as sensor readings, Bluetooth transmission, serializing data, and managing MQTT communication align well with my practical experience of wireless protocols learnt within the course as the lab's partner A. I, therefore, am completing these tasks and detailing all relevant wireless protocol for packeted data. 
@@ -95,6 +95,13 @@ I am to handle all the communication between the base node and the sensor nodes 
 Since I made the GUI for Prac 3, I am going to continue with the PC GUI for this task, requiring some expansion on the previous task. Furthermore, I take responsibility for the flower outputs, using the Wifi connection to directly control the servo motor for the petals (PWM) and the LED brightness (analog) with GPIO pins.
 
 ## Equipment Needed
-## Progress 
+- nRF52840 Board 
+- Thingy52 
+- Sound Sensor (KY-03) 
+- M5core2 
+- Mechanical Flower w/ servo and playground express board
+
+
+## Achievement of KPIs
 
 </div>
