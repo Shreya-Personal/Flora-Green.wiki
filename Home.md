@@ -116,4 +116,11 @@ This project achieves all of its goals as set out by its proposal and the associ
 
 ![image](https://github.com/Shreya-Personal/Flora-Green/assets/110072385/8cb38461-9fe2-4702-81b4-21597a533a52)
 
+## Project Configurability and Field Deploying Plan
+The steps taken to ensure the project can be reconfigured or deployed include: 
+- Building the software in a modular fashion, where extra threads can be added to increase functionality. 
+- Ensuring correct wiring diagrams so hardware can be replicated. 
+- Header files so that shared data structures can be altered. e.g UUID of Bluetooth platform. 
+- Clear build instructions within ReadME.md to get started. 
+
 </div>
