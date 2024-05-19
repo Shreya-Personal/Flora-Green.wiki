@@ -94,6 +94,9 @@ I am to handle all the communication between the base node and the sensor nodes 
 ### Team Member B: James Walker (JW)
 Since I made the GUI for Prac 3, I am going to continue with the PC GUI for this task, requiring some expansion on the previous task. Furthermore, I take responsibility for the flower outputs, using the Wifi connection to directly control the servo motor for the petals (PWM) and the LED brightness (analog) with GPIO pins.
 
+![Untitled](https://github.com/Shreya-Personal/Flora-Green/assets/110072385/1ff16fbc-896c-4ea0-bac8-360a2f96abac)
+
+
 ## Equipment Needed
 - nRF52840 Board 
 - Thingy52 
