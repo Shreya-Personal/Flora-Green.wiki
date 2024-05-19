@@ -104,4 +104,13 @@ Since I made the GUI for Prac 3, I am going to continue with the PC GUI for this
 
 ## Achievement of KPIs
 
+This project achieves all of its goals as set out by its proposal and the associated KPIs. The system overview diagram is fully accurate, summarising the end-to-end process for the flower control.
+* Sensor Measurements: fully accurate and reliable, Kalman filter stabilises
+* Measurement Display: sensor data and flower status is clearly displayed on screen, updates within 1s
+* Flower Control: petals open and shut, LEDs have adjustable brightness, M5Core2 is capable of controlling
+* Communication: Bluetooth works, UART works, Wifi works, mostly reliable and reconnects as needed
+* Flower Sensitivity: flower is controlled by sensor values, demonstrable by changing threshold ranges
+
+![image](https://github.com/Shreya-Personal/Flora-Green/assets/110072385/8cb38461-9fe2-4702-81b4-21597a533a52)
+
 </div>
